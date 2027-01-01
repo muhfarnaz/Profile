@@ -261,7 +261,7 @@ const PORTFOLIO_DATA = {
       role: "Informatics Engineering Student (S1)",
       place: "Universitas Muhammadiyah Cirebon",
       summary:
-        "Studying while working, with interest in data analytics, data management, and systems analysis. Member of the HIMA PDD division (design & publication).",
+        "Studying while working, with interest in data analytics, data management, and systems analysis.",
     },
     {
       period: "FEB 2024 — MAR 2026",
