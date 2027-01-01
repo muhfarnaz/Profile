@@ -160,8 +160,8 @@ const PORTFOLIO_DATA = {
       overview:
         "A dark editorial portfolio with data-driven content, so every text, project, and skill can be edited from a single data file.",
       outcome: "Published on GitHub Pages.",
-      link: "https://muhfarnaz.github.io/Landing-Page1",
-      repo: "https://github.com/muhfarnaz/Landing-Page1",
+      link: "https://muhfarnaz.github.io/Profile",
+      repo: "https://github.com/muhfarnaz/Profile",
     },
   ],
 
