@@ -39,7 +39,7 @@ const PORTFOLIO_DATA = {
     {
       name: "GitHub",
       icon: "github",
-      url: "https://github.com/fariz-19",
+      url: "https://github.com/muhfarnaz",
       ariaLabel: "Visit Fariz on GitHub",
     },
     {
@@ -160,8 +160,8 @@ const PORTFOLIO_DATA = {
       overview:
         "A dark editorial portfolio with data-driven content, so every text, project, and skill can be edited from a single data file.",
       outcome: "Published on GitHub Pages.",
-      link: "https://fariz-19.github.io/Landing-Page1",
-      repo: "https://github.com/fariz-19/Landing-Page1",
+      link: "https://muhfarnaz.github.io/Landing-Page1",
+      repo: "https://github.com/muhfarnaz/Landing-Page1",
     },
   ],
 
