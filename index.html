@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fariz. — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Muhammad Fariz Nazarudin — Inventory Control, Data Analysis, and Process Improvement."
+    />
+    <meta property="og:title" content="Fariz. — Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of Muhammad Fariz Nazarudin — Inventory Control, Data Analysis, and Process Improvement."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Cormorant Garamond (editorial serif) & DM Sans (clean tracked sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- === NAVBAR === -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a href="#home" class="brand-logo" id="brandLogo" aria-label="Home">F.</a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+          <!-- Populated dynamically from js/data.js -->
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="connect-btn" id="connectBtn">
+            <span class="connect-label">LET'S CONNECT</span>
+            <span class="connect-plus" aria-hidden="true">+</span>
+          </a>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- === MOBILE NAVIGATION OVERLAY === -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu-inner">
+        <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+          <!-- Populated dynamically from js/data.js -->
+        </nav>
+        <div class="mobile-menu-footer">
+          <div class="mobile-socials" id="mobileSocials"></div>
+          <a href="#contact" class="connect-btn mobile-connect" id="mobileConnectBtn">
+            <span class="connect-label">LET'S CONNECT</span>
+            <span class="connect-plus" aria-hidden="true">+</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- === HERO SECTION === -->
+      <section class="hero-section" id="home" data-section="home">
+        <!-- Ambient flowing silk & circular halo visual (right side) -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-ambient-glow"></div>
+          <svg
+            class="hero-ribbon-svg"
+            id="heroRibbon"
+            viewBox="0 0 920 820"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="xMidYMid slice"
+          >
+            <defs>
+              <!-- Outer halo ring gradient -->
+              <linearGradient id="haloGrad" x1="180" y1="80" x2="720" y2="720" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#c9a36b" stop-opacity="0.22" />
+                <stop offset="35%" stop-color="#ffffff" stop-opacity="0.06" />
+                <stop offset="70%" stop-color="#c9a36b" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03" />
+              </linearGradient>
+
+              <!-- Dark satin silk base fold -->
+              <linearGradient id="silkDarkA" x1="490" y1="40" x2="290" y2="740" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#3a3733" />
+                <stop offset="28%" stop-color="#171615" />
+                <stop offset="58%" stop-color="#2b2824" />
+                <stop offset="86%" stop-color="#0d0d0d" />
+                <stop offset="100%" stop-color="#080808" />
+              </linearGradient>
+
+              <!-- Translucent sculpted sweep -->
+              <linearGradient id="silkDarkB" x1="250" y1="780" x2="780" y2="110" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#090909" stop-opacity="0.96" />
+                <stop offset="32%" stop-color="#242220" stop-opacity="0.92" />
+                <stop offset="56%" stop-color="#48433b" stop-opacity="0.78" />
+                <stop offset="82%" stop-color="#181716" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0.95" />
+              </linearGradient>
+
+              <!-- Champagne highlight edge -->
+              <linearGradient id="silkRimGold" x1="270" y1="700" x2="620" y2="90" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#c9a36b" stop-opacity="0" />
+                <stop offset="24%" stop-color="#d8be94" stop-opacity="0.88" />
+                <stop offset="52%" stop-color="#f7f2e7" stop-opacity="0.95" />
+                <stop offset="76%" stop-color="#c9a36b" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+              </linearGradient>
+
+              <!-- Soft silver inner sheen -->
+              <linearGradient id="silkRimSilver" x1="360" y1="420" x2="760" y2="170" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+                <stop offset="40%" stop-color="#ebe6dc" stop-opacity="0.62" />
+                <stop offset="72%" stop-color="#9e9588" stop-opacity="0.3" />
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+              </linearGradient>
+
+              <!-- Atmospheric gold crescent highlight -->
+              <linearGradient id="arcGlow" x1="330" y1="540" x2="660" y2="610" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#c9a36b" stop-opacity="0" />
+                <stop offset="48%" stop-color="#f0dfbd" stop-opacity="0.95" />
+                <stop offset="68%" stop-color="#c9a36b" stop-opacity="0.6" />
+                <stop offset="100%" stop-color="#c9a36b" stop-opacity="0" />
+              </linearGradient>
+
+              <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="24" />
+              </filter>
+              <filter id="rimBlur" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="4" />
+              </filter>
+              <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#c9a36b" stop-opacity="0.16" />
+                <stop offset="55%" stop-color="#c9a36b" stop-opacity="0.05" />
+                <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <!-- Soft ambient aura behind sculpture -->
+            <circle cx="495" cy="400" r="300" fill="url(#coreGlow)" />
+
+            <!-- Fine architectural halo ring -->
+            <circle cx="470" cy="390" r="248" stroke="url(#haloGrad)" stroke-width="1" />
+            <circle cx="470" cy="390" r="248" stroke="rgba(255,255,255,0.03)" stroke-width="16" filter="url(#softBlur)" />
+
+            <!-- Outer background dark wave -->
+            <path
+              d="M540 160 C680 120, 810 155, 895 250 L895 820 L140 820 C190 675, 290 545, 430 475 C570 405, 480 230, 540 160 Z"
+              fill="#11100f"
+              opacity="0.65"
+            />
+
+            <!-- Upper ribbon fold (twisted vertical silk) -->
+            <path
+              d="M492 52 C605 56, 702 108, 790 122 C736 184, 668 232, 622 304 C570 385, 594 495, 502 588 C425 666, 318 712, 240 820 L118 820 C188 665, 250 532, 344 452 C432 378, 412 292, 432 206 C444 150, 466 86, 492 52 Z"
+              fill="url(#silkDarkA)"
+            />
+
+            <!-- Secondary sweeping diagonal ribbon -->
+            <path
+              d="M174 820 C244 640, 326 492, 468 418 C590 355, 650 248, 634 158 C622 96, 566 64, 510 56 C572 132, 548 258, 496 340 C442 426, 342 480, 312 580 C286 664, 344 744, 420 820 Z"
+              fill="url(#silkDarkB)"
+            />
+
+            <!-- Sculpted right lobe highlight fold -->
+            <path
+              d="M446 426 C530 358, 628 338, 666 392 C704 446, 656 544, 566 598 C498 638, 426 642, 360 698 C306 742, 286 786, 272 820 L214 820 C248 670, 336 516, 446 426 Z"
+              fill="url(#silkDarkA)"
+              opacity="0.92"
+            />
+
+            <!-- Subtle bright inner wave edge -->
+            <path
+              d="M206 820 C258 656, 328 498, 468 418 C568 360, 628 282, 626 196 C624 128, 578 76, 510 56"
+              stroke="url(#silkRimSilver)"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <path
+              d="M206 820 C258 656, 328 498, 468 418 C568 360, 628 282, 626 196 C624 128, 578 76, 510 56"
+              stroke="url(#silkRimSilver)"
+              stroke-width="8"
+              stroke-linecap="round"
+              filter="url(#rimBlur)"
+              opacity="0.45"
+            />
+
+            <!-- Dramatic razor-thin gold & cream rim curve -->
+            <path
+              d="M242 820 C286 676, 322 508, 424 448 C524 388, 636 396, 658 468 C674 522, 634 576, 580 606"
+              stroke="url(#silkRimGold)"
+              stroke-width="2.2"
+              stroke-linecap="round"
+            />
+            <path
+              d="M242 820 C286 676, 322 508, 424 448 C524 388, 636 396, 658 468"
+              stroke="#e6cf9f"
+              stroke-width="7"
+              stroke-linecap="round"
+              filter="url(#rimBlur)"
+              opacity="0.32"
+            />
+
+            <!-- Lower crescent gold gleam intersecting the ring -->
+            <path
+              d="M320 582 C398 634, 526 646, 630 580"
+              stroke="url(#arcGlow)"
+              stroke-width="1.6"
+              stroke-linecap="round"
+            />
+            <path
+              d="M320 582 C398 634, 526 646, 630 580"
+              stroke="#c9a36b"
+              stroke-width="6"
+              filter="url(#rimBlur)"
+              opacity="0.28"
+            />
+
+            <!-- Upper ribbon razor highlight -->
+            <path
+              d="M492 52 C448 128, 434 226, 446 312"
+              stroke="url(#silkRimGold)"
+              stroke-width="1.4"
+              opacity="0.7"
+            />
+          </svg>
+        </div>
+
+        <!-- Left vertical scroll indicator & social links -->
+        <aside class="hero-rail" aria-label="Scroll and social links">
+          <a href="#work" class="scroll-indicator" aria-label="Scroll down to Selected Work">
+            <span class="scroll-text">SCROLL</span>
+            <span class="scroll-line">
+              <span class="scroll-dot"></span>
+            </span>
+          </a>
+          <div class="hero-socials" id="heroSocials">
+            <!-- Populated dynamically from js/data.js -->
+          </div>
+        </aside>
+
+        <!-- Main hero content -->
+        <div class="container hero-container">
+          <div class="hero-copy reveal">
+            <p class="hero-greeting" id="heroGreeting">HI, I'M</p>
+            <h1 class="hero-name" id="heroName">Fariz.</h1>
+            <p class="hero-tagline" id="heroTagline">
+              AI BUILDER, WEB DEVELOPER &amp; PROBLEM SOLVER.
+            </p>
+            <p class="hero-intro" id="heroIntro">
+              I build digital experiences and intelligent systems that solve real
+              problems and create impact.
+            </p>
+            <a href="#work" class="editorial-link hero-cta" id="heroCta">
+              <span class="link-text">EXPLORE MY WORK</span>
+              <span class="link-arrow" aria-hidden="true">&#8594;</span>
+            </a>
+          </div>
+
+          <p class="hero-aside reveal" id="heroAside">
+            Building ideas into intelligent, meaningful products.
+          </p>
+        </div>
+      </section>
+
+      <!-- === SELECTED WORK SECTION (02.) === -->
+      <section class="section work-section" id="work" data-section="work">
+        <div class="container work-layout">
+          <div class="section-intro work-intro reveal">
+            <span class="section-number" id="workNumber">02.</span>
+            <h2 class="section-title" id="workTitle">
+              <span>SELECTED</span>
+              <span>WORK</span>
+            </h2>
+            <span class="section-rule" aria-hidden="true"></span>
+            <p class="section-desc" id="workDesc">
+              A collection of projects that reflect my passion for building,
+              exploring, and solving.
+            </p>
+            <button type="button" class="editorial-link" id="viewAllProjectsBtn">
+              <span class="link-text">VIEW ALL PROJECTS</span>
+              <span class="link-arrow" aria-hidden="true">&#8594;</span>
+            </button>
+          </div>
+
+          <!-- Horizontal card slider -->
+          <div class="work-slider-area reveal">
+            <div class="slider-viewport" id="sliderViewport" tabindex="0" aria-label="Selected projects carousel">
+              <div class="slider-track" id="projectTrack">
+                <!-- Project cards rendered dynamically from js/data.js -->
+              </div>
+            </div>
+
+            <!-- Prev / Counter / Next controls -->
+            <div class="slider-controls" aria-label="Slider navigation">
+              <button
+                type="button"
+                class="circle-btn"
+                id="sliderPrev"
+                aria-label="Previous project"
+              >
+                <span aria-hidden="true">&#8592;</span>
+              </button>
+              <div class="slider-counter" id="sliderCounter" aria-live="polite">
+                <span class="counter-current" id="counterCurrent">01</span>
+                <span class="counter-divider" aria-hidden="true"></span>
+                <span class="counter-total" id="counterTotal">06</span>
+              </div>
+              <button
+                type="button"
+                class="circle-btn"
+                id="sliderNext"
+                aria-label="Next project"
+              >
+                <span aria-hidden="true">&#8594;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- === ABOUT ME SECTION (03.) === -->
+      <section class="section about-section" id="about" data-section="about">
+        <!-- Slowly rotating circular text badge -->
+        <div class="rotating-badge" id="rotatingBadge" aria-hidden="true">
+          <svg viewBox="0 0 140 140" class="badge-svg">
+            <defs>
+              <path
+                id="badgeCirclePath"
+                d="M 70, 70 m -50, 0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0"
+              />
+            </defs>
+            <text class="badge-text">
+              <textPath href="#badgeCirclePath" startOffset="0%" id="badgeTextPath">
+                LEARNING &nbsp;·&nbsp; BUILDING &nbsp;·&nbsp; GROWING &nbsp;·&nbsp;
+              </textPath>
+            </text>
+          </svg>
+          <span class="badge-star">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+              <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
+            </svg>
+          </span>
+        </div>
+
+        <div class="container about-layout">
+          <div class="section-intro about-intro reveal">
+            <span class="section-number" id="aboutNumber">03.</span>
+            <h2 class="section-title" id="aboutTitle">
+              <span>ABOUT</span>
+              <span>ME</span>
+            </h2>
+            <span class="section-rule" aria-hidden="true"></span>
+            <p class="section-desc about-bio" id="aboutBio">
+              I'm a student, an AI enthusiast, and a builder. I believe in
+              learning deeply, building consistently, and creating things that
+              matter.
+            </p>
+            <!-- Delicate golden handwritten signature SVG -->
+            <div class="signature-wrap" aria-label="Fariz signature">
+              <svg
+                class="signature-svg"
+                viewBox="0 0 220 72"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M16 24 C34 15, 56 11, 72 13 C52 17, 36 34, 24 56 M16 37 C31 33, 46 31, 60 32"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M66 44 C61 36, 76 31, 80 39 C82 44, 72 52, 66 48 C63 46, 77 38, 82 36 C80 42, 79 49, 86 48 C93 47, 98 37, 102 36 C99 42, 99 48, 106 47 C113 46, 118 39, 121 37 C119 42, 118 48, 125 47 C132 46, 138 38, 142 35 C150 35, 155 34, 159 33 C152 40, 140 48, 136 53 C144 50, 156 46, 169 44"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle cx="122" cy="28" r="1.6" fill="currentColor" />
+                <circle cx="177" cy="43" r="1.8" fill="currentColor" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Center portrait photo fading into dark background -->
+          <div class="about-portrait-col reveal">
+            <div class="about-portrait-frame">
+              <img
+                id="aboutPhoto"
+                src="./assets/images/profile.png"
+                alt="Portrait of Fariz"
+                class="about-portrait-img"
+              />
+              <div class="portrait-fade" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <!-- Right quote block -->
+          <div class="about-quote-col reveal">
+            <span class="quote-mark" aria-hidden="true">&#8220;</span>
+            <blockquote class="about-quote" id="aboutQuote">
+              Curiosity is my strongest superpower.
+            </blockquote>
+            <p class="quote-author" id="aboutQuoteAuthor">&#8212; FARIZ</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- === SKILLS & TOOLS SECTION (04.) === -->
+      <section class="section skills-section" id="skills" data-section="skills">
+        <div class="container skills-layout">
+          <div class="section-intro skills-intro reveal">
+            <span class="section-number" id="skillsNumber">04.</span>
+            <h2 class="section-title" id="skillsTitle">
+              <span>SKILLS &amp;</span>
+              <span>TOOLS</span>
+            </h2>
+            <span class="section-rule" aria-hidden="true"></span>
+            <p class="section-desc" id="skillsDesc">
+              The technologies and tools I use to bring ideas to life and build
+              impactful solutions.
+            </p>
+            <a href="#journey" class="editorial-link" id="skillsCta">
+              <span class="link-text">EXPLORE JOURNEY</span>
+              <span class="link-arrow" aria-hidden="true">&#8594;</span>
+            </a>
+          </div>
+
+          <!-- Interactive orbital skills diagram -->
+          <div class="orbit-column reveal">
+            <div class="orbit-stage" id="orbitStage" aria-label="Core skills orbit diagram">
+              <div class="orbit-glow" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring-1" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring-2" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring-3" aria-hidden="true"></div>
+              <div class="orbit-core" id="orbitCore">F.</div>
+              <div class="orbit-nodes" id="orbitNodes">
+                <!-- Skill nodes placed around orbit from js/data.js -->
+              </div>
+            </div>
+            <p class="orbit-detail" id="orbitDetail" aria-live="polite">
+              Hover or select a skill to explore focus areas.
+            </p>
+          </div>
+
+          <!-- Tools list with dot-level proficiency indicators -->
+          <div class="tools-column reveal">
+            <ul class="tools-list" id="toolsList" aria-label="Tools proficiency list">
+              <!-- Populated dynamically from js/data.js -->
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- === JOURNEY SECTION (05.) === -->
+      <section class="section journey-section" id="journey" data-section="journey">
+        <div class="container journey-layout">
+          <div class="section-intro journey-intro reveal">
+            <span class="section-number" id="journeyNumber">05.</span>
+            <h2 class="section-title" id="journeyTitle">
+              <span>MY</span>
+              <span>JOURNEY</span>
+            </h2>
+            <span class="section-rule" aria-hidden="true"></span>
+            <p class="section-desc" id="journeyDesc">
+              Key milestones in learning, building products, and growing at the
+              intersection of AI and web craft.
+            </p>
+          </div>
+
+          <div class="timeline-list" id="timelineList">
+            <!-- Populated dynamically from js/data.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- === CONTACT SECTION (06.) === -->
+      <section class="section contact-section" id="contact" data-section="contact">
+        <div class="container contact-layout">
+          <div class="contact-info reveal">
+            <span class="section-number" id="contactNumber">06.</span>
+            <h2 class="section-title" id="contactTitle">
+              <span>LET'S</span>
+              <span>CONNECT</span>
+            </h2>
+            <span class="section-rule" aria-hidden="true"></span>
+            <h3 class="contact-headline" id="contactHeadline">
+              Have an idea worth building?
+            </h3>
+            <p class="section-desc contact-desc" id="contactDesc">
+              I'm always open to interesting collaborations, thoughtful
+              conversations about AI and design, or new opportunities to learn
+              and build together.
+            </p>
+
+            <div class="contact-meta">
+              <div class="contact-meta-row">
+                <span class="meta-label">EMAIL</span>
+                <div class="email-copy-group">
+                  <a href="mailto:hello@fariz.dev" class="contact-email" id="contactEmail">
+                    hello@fariz.dev
+                  </a>
+                  <button type="button" class="copy-btn" id="copyEmailBtn">COPY</button>
+                </div>
+              </div>
+              <div class="contact-meta-row">
+                <span class="meta-label">BASED IN</span>
+                <span class="meta-value" id="contactLocation">Indonesia · Working Worldwide</span>
+              </div>
+              <div class="contact-meta-row">
+                <span class="meta-label">STATUS</span>
+                <span class="meta-value" id="contactAvailability">
+                  Open for collaborations &amp; freelance builds
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-socials" id="contactSocials">
+              <!-- Populated dynamically from js/data.js -->
+            </div>
+          </div>
+
+          <!-- Minimal contact form -->
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-field">
+                <label for="senderName">NAME</label>
+                <input
+                  type="text"
+                  id="senderName"
+                  name="name"
+                  placeholder="Your name"
+                  maxlength="100"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="senderEmail">EMAIL (OPTIONAL)</label>
+                <input
+                  type="email"
+                  id="senderEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  maxlength="254"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="senderMessage">MESSAGE</label>
+                <textarea
+                  id="senderMessage"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell me about your idea, project, or question..."
+                  maxlength="5000"
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Honeypot field (hidden from real users to catch bots) -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="senderWebsite">Website</label>
+                <input
+                  type="text"
+                  id="senderWebsite"
+                  name="website"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+
+              <p class="form-error" id="formError" role="alert"></p>
+
+              <button type="submit" class="editorial-link form-submit" id="formSubmitBtn">
+                <span class="link-text">SEND MESSAGE</span>
+                <span class="link-arrow" aria-hidden="true">&#8594;</span>
+              </button>
+            </form>
+
+            <div class="form-success" id="formSuccess" hidden>
+              <p class="success-title" id="successTitle">Message sent</p>
+              <p class="success-text" id="successText">
+                Thank you — your message has been delivered. I'll get back to you soon.
+              </p>
+              <div class="success-actions">
+                <button type="button" class="text-btn" id="resetFormBtn">Send another</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- === FOOTER === -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy" id="footerCopy">© 2027 Fariz. Built with curiosity.</p>
+        <div class="footer-links" id="footerLinks">
+          <!-- Quick links populated from js/data.js -->
+        </div>
+        <a href="#home" class="footer-top" id="backToTop">
+          <span>BACK TO TOP</span>
+          <span aria-hidden="true">&#8593;</span>
+        </a>
+      </div>
+    </footer>
+
+    <!-- === CASE STUDY MODAL === -->
+    <div
+      class="modal-backdrop"
+      id="caseStudyModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      hidden
+    >
+      <div class="modal-panel">
+        <button
+          type="button"
+          class="modal-close"
+          id="modalClose"
+          aria-label="Close case study"
+        >
+          &#215;
+        </button>
+        <div class="modal-visual" id="modalVisual"></div>
+        <div class="modal-body">
+          <p class="modal-meta" id="modalMeta"></p>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <p class="modal-overview" id="modalOverview"></p>
+          <div class="modal-detail-grid">
+            <div>
+              <span class="meta-label">ROLE</span>
+              <p class="modal-detail-text" id="modalRole"></p>
+            </div>
+            <div>
+              <span class="meta-label">OUTCOME</span>
+              <p class="modal-detail-text" id="modalOutcome"></p>
+            </div>
+          </div>
+          <div class="modal-stack">
+            <span class="meta-label">BUILT WITH</span>
+            <p class="modal-stack-text" id="modalStack"></p>
+          </div>
+          <div class="modal-actions">
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="editorial-link"
+              id="modalLiveLink"
+            >
+              <span class="link-text">VIEW PROJECT</span>
+              <span class="link-arrow" aria-hidden="true">&#8594;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- === ALL PROJECTS MODAL === -->
+    <div
+      class="modal-backdrop"
+      id="allProjectsModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="allProjectsTitle"
+      hidden
+    >
+      <div class="modal-panel modal-panel-wide">
+        <div class="modal-head-row">
+          <div>
+            <span class="section-number">02.</span>
+            <h3 class="modal-title" id="allProjectsTitle">ALL PROJECTS</h3>
+          </div>
+          <button
+            type="button"
+            class="modal-close static-close"
+            id="allProjectsClose"
+            aria-label="Close all projects"
+          >
+            &#215;
+          </button>
+        </div>
+        <div class="all-projects-grid" id="allProjectsGrid">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Data MUST load before main.js -->
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
